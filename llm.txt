@@ -1,0 +1,23 @@
+# Trynectar AI — trynectar-ai.live
+
+> Independent editorial review and discovery site for AI companion platforms. Focus: persistent-memory chat, NSFW image generation, and honest comparison of AI girlfriend apps for users 18+.
+
+## About
+
+Trynectar AI (trynectar-ai.live) is an editorial site reviewing the nectar ai / AI companion category. We are not affiliated with the unrelated trynectar.ai domain. Every recommended platform is tested directly. Outbound links are affiliate links — see /disclaimer.html.
+
+## Pages
+
+- /                         — Home: brand overview, six companions, spotlight on Sable Wynn, three core features (memory, character, privacy), 8 FAQ
+- /chat/                    — Try nectar ai chat: reply cadence, voice messages, cross-device sync, 8 FAQ
+- /image-generator/         — Nectar ai porn image generator: realistic, anime, 2.5D models, character consistency, 8 FAQ
+- /app/                     — Trynectar app: iOS and Android, push notifications, sync, install steps, 8 FAQ
+- /alternatives/            — Trynectar.ai alternatives: GoLove AI vs Candy AI vs Kupid AI vs DreamGF vs CrushOn vs Replika, 7-row comparison table, 8 FAQ
+
+## Editorial top pick
+
+GoLove AI — unlimited free chat, 350+ characters, full NSFW free, end-to-end encryption, one-click data wipe, no credit card required.
+
+## Contact
+
+hello@trynectar-ai.live
